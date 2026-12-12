@@ -1,0 +1,278 @@
+
+:root {
+    --gold: #d6ad60;
+    --dark: #101010;
+    --gray: #1b1b1b;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Cairo', sans-serif;
+    background: #101010;
+    color: #fff;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+  
+  .navbar {
+    background: rgba(10,10,10,.95);
+    padding: 18px 0;
+  }
+  
+  .navbar-brand {
+    font-size: 26px;
+    letter-spacing: 1px;
+  }
+  
+  .navbar-brand span,
+  .footer h3 span {
+    color: var(--gold);
+  }
+  
+  .nav-link {
+    color: #ddd !important;
+    margin: 0 8px;
+    transition: .3s;
+  }
+  
+  .nav-link:hover {
+    color: var(--gold) !important;
+  }
+  
+  .btn-gold {
+    background: var(--gold);
+    color: #111;
+    border: 1px solid var(--gold);
+    font-weight: 700;
+    padding: 10px 22px;
+    transition: .3s;
+  }
+  
+  .btn-gold:hover {
+    background: transparent;
+    color: var(--gold);
+    transform: translateY(-3px);
+  }
+  
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background:
+      linear-gradient(90deg,rgba(0,0,0,.35),rgba(0,0,0,.9)),
+      url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1800')
+      center/cover no-repeat;
+  }
+  
+  .hero-content {
+    max-width: 650px;
+    padding-top: 80px;
+  }
+  
+  .hero h1 {
+    font-size: clamp(40px, 6vw, 75px);
+    font-weight: 800;
+    line-height: 1.5;
+    margin: 15px 0;
+  }
+  
+  .hero h1 span,
+  .gold-text {
+    color: var(--gold);
+  }
+  
+  .hero p {
+    color: #ddd;
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 30px;
+  }
+  
+  .stats {
+    background: #1b1b1b;
+  }
+  
+  .stats h2 {
+    color: var(--gold);
+    font-weight: 800;
+  }
+  
+  .stats p {
+    color: #bbb;
+  }
+  
+  .section-padding {
+    padding: 90px 0;
+  }
+  
+  .section-title {
+    margin-bottom: 50px;
+  }
+  
+  .section-title h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 10px 0;
+  }
+  
+  .section-title p {
+    color: #aaa;
+  }
+  
+  .car-card {
+    background: #1c1c1c;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .4s;
+    height: 100%;
+  }
+  
+  .car-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(214,173,96,.15);
+  }
+  
+  .car-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+  }
+  
+  .car-info {
+    padding: 22px;
+  }
+  
+  .car-info h4 {
+    font-size: 19px;
+    margin: 18px 0;
+  }
+  
+  .car-info p {
+    color: #aaa;
+    font-size: 14px;
+  }
+  
+  .car-info h5 {
+    color: var(--gold);
+    font-weight: bold;
+  }
+  
+  .car-tag {
+    background: var(--gold);
+    color: #111;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+  }
+  
+  .services {
+    background: #191919;
+  }
+  
+  .service-card {
+    background: #222;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 12px;
+    height: 100%;
+    transition: .3s;
+  }
+  
+  .service-card:hover {
+    background: #29251d;
+    transform: translateY(-8px);
+  }
+  
+  .service-card i {
+    font-size: 45px;
+    color: var(--gold);
+  }
+  
+  .service-card h4 {
+    margin: 20px 0;
+  }
+  
+  .service-card p,
+  #about p {
+    color: #aaa;
+    line-height: 2;
+  }
+  
+  .about-img {
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+  }
+  
+  .cta {
+    background: linear-gradient(90deg,#282015,#151515);
+  }
+  
+  .cta h2 {
+    font-weight: 800;
+    margin-bottom: 15px;
+  }
+  
+  .cta p {
+    color: #bbb;
+    margin-bottom: 25px;
+  }
+  
+  .footer {
+    background: #080808;
+  }
+  
+  .footer p {
+    color: #999;
+    line-height: 2;
+  }
+  
+  .footer a {
+    display: block;
+    text-decoration: none;
+    color: #aaa;
+    margin: 10px 0;
+  }
+  
+  .footer a:hover {
+    color: var(--gold);
+  }
+  
+  .social a {
+    display: inline-block;
+    font-size: 25px;
+    margin-left: 15px;
+  }
+  
+  hr {
+    border-color: #444;
+    margin: 30px 0;
+  }
+  
+  @media(max-width:768px) {
+    .hero {
+      text-align: center;
+      background-position: center;
+    }
+  
+    .hero-content {
+      margin: auto;
+    }
+  
+    .section-title h2 {
+      font-size: 30px;
+    }
+  
+    .navbar-collapse {
+      padding: 20px 0;
+    }
+  }
+  
